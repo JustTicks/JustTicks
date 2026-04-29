@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="390" viewBox="0 0 730 390">
+
+  <!-- BACKGROUND -->
+  <rect width="730" height="390" fill="#0d1117" rx="10"/>
+  <rect x="1" y="1" width="728" height="388" fill="none" stroke="#21262d" stroke-width="1.5" rx="10"/>
+
+  <!-- TITLE -->
+  <text x="365" y="28" text-anchor="middle" fill="#00FF41" font-family="'Courier New',monospace" font-size="15" font-weight="bold" letter-spacing="2">⚡  L2 ORDERBOOK — JUSTTICKS  ⚡</text>
+  <circle cx="45" cy="23" r="5" fill="#00FF41">
+    <animate attributeName="opacity" values="1;0.1;1" dur="1.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="56" y="28" fill="#00FF41" font-family="'Courier New',monospace" font-size="11" font-weight="bold">LIVE</text>
+
+  <!-- COLUMN HEADERS -->
+  <line x1="15" y1="38" x2="715" y2="38" stroke="#21262d" stroke-width="1"/>
+  <text x="122" y="54" text-anchor="end" fill="#8b949e" font-family="'Courier New',monospace" font-size="11" letter-spacing="1">QTY</text>
+  <text x="330" y="54" text-anchor="middle" fill="#8b949e" font-family="'Courier New',monospace" font-size="11" letter-spacing="1">▓ SIZE ▓</text>
+  <text x="542" y="54" fill="#8b949e" font-family="'Courier New',monospace" font-size="11" letter-spacing="1">PRICE</text>
+  <line x1="15" y1="59" x2="715" y2="59" stroke="#21262d" stroke-width="1"/>
+
+  <!-- ══════════════ ASK ROWS ══════════════ -->
+
+  <!-- ASK5  100.05  qty:[450,523,381]  bars:[120,140,102]  dur=2.8s begin=0s -->
+  <rect x="15" y="62" width="700" height="27" fill="#110808" rx="2"/>
+  <rect x="138" y="67" height="17" fill="#cc2222" opacity="0.8" rx="2">
+    <animate attributeName="width" values="120;140;102;120" dur="2.8s" repeatCount="indefinite" begin="0s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="80" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="1"> 450<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="2.8s" repeatCount="indefinite" begin="0s" calcMode="discrete"/></text>
+  <text x="122" y="80" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 523<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="2.8s" repeatCount="indefinite" begin="0s" calcMode="discrete"/></text>
+  <text x="122" y="80" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 381<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="2.8s" repeatCount="indefinite" begin="0s" calcMode="discrete"/></text>
+  <text x="542" y="80" fill="#ff7777" font-family="'Courier New',monospace" font-size="12">100.05</text>
+
+  <!-- ASK4  100.04  qty:[820,775,910]  bars:[219,207,244]  dur=3.2s begin=0.4s -->
+  <rect x="15" y="89" width="700" height="27" fill="#0d1117" rx="2"/>
+  <rect x="138" y="94" height="17" fill="#cc2222" opacity="0.8" rx="2">
+    <animate attributeName="width" values="219;207;244;219" dur="3.2s" repeatCount="indefinite" begin="0.4s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="107" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="1"> 820<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="3.2s" repeatCount="indefinite" begin="0.4s" calcMode="discrete"/></text>
+  <text x="122" y="107" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 775<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="3.2s" repeatCount="indefinite" begin="0.4s" calcMode="discrete"/></text>
+  <text x="122" y="107" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 910<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="3.2s" repeatCount="indefinite" begin="0.4s" calcMode="discrete"/></text>
+  <text x="542" y="107" fill="#ff7777" font-family="'Courier New',monospace" font-size="12">100.04</text>
+
+  <!-- ASK3  100.03  qty:[310,398,285]  bars:[83,107,76]  dur=2.6s begin=0.7s -->
+  <rect x="15" y="116" width="700" height="27" fill="#110808" rx="2"/>
+  <rect x="138" y="121" height="17" fill="#cc2222" opacity="0.8" rx="2">
+    <animate attributeName="width" values="83;107;76;83" dur="2.6s" repeatCount="indefinite" begin="0.7s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="134" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="1"> 310<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="2.6s" repeatCount="indefinite" begin="0.7s" calcMode="discrete"/></text>
+  <text x="122" y="134" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 398<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="2.6s" repeatCount="indefinite" begin="0.7s" calcMode="discrete"/></text>
+  <text x="122" y="134" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0"> 285<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="2.6s" repeatCount="indefinite" begin="0.7s" calcMode="discrete"/></text>
+  <text x="542" y="134" fill="#ff7777" font-family="'Courier New',monospace" font-size="12">100.03</text>
+
+  <!-- ASK2  100.02  qty:[1100,1050,1230]  bars:[294,281,329]  dur=3.5s begin=0.2s -->
+  <rect x="15" y="143" width="700" height="27" fill="#0d1117" rx="2"/>
+  <rect x="138" y="148" height="17" fill="#cc2222" opacity="0.8" rx="2">
+    <animate attributeName="width" values="294;281;329;294" dur="3.5s" repeatCount="indefinite" begin="0.2s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="161" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="1">1100<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="3.5s" repeatCount="indefinite" begin="0.2s" calcMode="discrete"/></text>
+  <text x="122" y="161" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0">1050<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="3.5s" repeatCount="indefinite" begin="0.2s" calcMode="discrete"/></text>
+  <text x="122" y="161" text-anchor="end" fill="#ff7777" font-family="'Courier New',monospace" font-size="12" opacity="0">1230<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="3.5s" repeatCount="indefinite" begin="0.2s" calcMode="discrete"/></text>
+  <text x="542" y="161" fill="#ff7777" font-family="'Courier New',monospace" font-size="12">100.02</text>
+
+  <!-- ASK1  100.01  BEST ASK — brighter, flash  qty:[200,245,178]  bars:[54,66,48]  dur=2.9s begin=0.9s -->
+  <rect x="15" y="170" width="700" height="27" fill="#1a0808" rx="2"/>
+  <rect x="15" y="170" width="700" height="27" fill="#ff0000" opacity="0" rx="2">
+    <animate attributeName="opacity" values="0;0.14;0;0;0" keyTimes="0;0.04;0.14;0.67;1" dur="2.9s" repeatCount="indefinite" begin="0.9s"/>
+  </rect>
+  <rect x="138" y="175" height="17" fill="#ff2222" opacity="0.95" rx="2">
+    <animate attributeName="width" values="54;66;48;54" dur="2.9s" repeatCount="indefinite" begin="0.9s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="188" text-anchor="end" fill="#ff3333" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="1"> 200<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="2.9s" repeatCount="indefinite" begin="0.9s" calcMode="discrete"/></text>
+  <text x="122" y="188" text-anchor="end" fill="#ff3333" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="0"> 245<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="2.9s" repeatCount="indefinite" begin="0.9s" calcMode="discrete"/></text>
+  <text x="122" y="188" text-anchor="end" fill="#ff3333" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="0"> 178<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="2.9s" repeatCount="indefinite" begin="0.9s" calcMode="discrete"/></text>
+  <text x="542" y="188" fill="#ff3333" font-family="'Courier New',monospace" font-size="12" font-weight="bold">100.01</text>
+
+  <!-- ══════════════ SPREAD ROW ══════════════ -->
+  <rect x="15" y="197" width="700" height="22" fill="#0a0e1a" rx="2"/>
+  <line x1="15" y1="197" x2="715" y2="197" stroke="#1f2f4a" stroke-width="1"/>
+  <line x1="15" y1="219" x2="715" y2="219" stroke="#1f2f4a" stroke-width="1"/>
+  <text x="365" y="212" text-anchor="middle" fill="#58a6ff" font-family="'Courier New',monospace" font-size="11" opacity="1">── SPREAD: 0.04  │  MID: 100.005 ──<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="4.2s" repeatCount="indefinite" calcMode="discrete"/></text>
+  <text x="365" y="212" text-anchor="middle" fill="#58a6ff" font-family="'Courier New',monospace" font-size="11" opacity="0">── SPREAD: 0.03  │  MID: 100.010 ──<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="4.2s" repeatCount="indefinite" calcMode="discrete"/></text>
+  <text x="365" y="212" text-anchor="middle" fill="#58a6ff" font-family="'Courier New',monospace" font-size="11" opacity="0">── SPREAD: 0.04  │  MID: 100.000 ──<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="4.2s" repeatCount="indefinite" calcMode="discrete"/></text>
+
+  <!-- ══════════════ BID ROWS ══════════════ -->
+
+  <!-- BID1  100.00  BEST BID — brighter, flash  qty:[600,650,575]  bars:[161,174,154]  dur=3.1s begin=0.3s -->
+  <rect x="15" y="221" width="700" height="27" fill="#081a08" rx="2"/>
+  <rect x="15" y="221" width="700" height="27" fill="#00ff00" opacity="0" rx="2">
+    <animate attributeName="opacity" values="0;0.10;0;0;0" keyTimes="0;0.04;0.14;0.67;1" dur="3.1s" repeatCount="indefinite" begin="0.3s"/>
+  </rect>
+  <rect x="138" y="226" height="17" fill="#00cc44" opacity="0.95" rx="2">
+    <animate attributeName="width" values="161;174;154;161" dur="3.1s" repeatCount="indefinite" begin="0.3s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="239" text-anchor="end" fill="#00dd44" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="1"> 600<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="3.1s" repeatCount="indefinite" begin="0.3s" calcMode="discrete"/></text>
+  <text x="122" y="239" text-anchor="end" fill="#00dd44" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="0"> 650<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="3.1s" repeatCount="indefinite" begin="0.3s" calcMode="discrete"/></text>
+  <text x="122" y="239" text-anchor="end" fill="#00dd44" font-family="'Courier New',monospace" font-size="12" font-weight="bold" opacity="0"> 575<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="3.1s" repeatCount="indefinite" begin="0.3s" calcMode="discrete"/></text>
+  <text x="542" y="239" fill="#00dd44" font-family="'Courier New',monospace" font-size="12" font-weight="bold">100.00</text>
+
+  <!-- BID2  99.99  qty:[950,880,1020]  bars:[254,236,273]  dur=2.7s begin=0.6s -->
+  <rect x="15" y="248" width="700" height="27" fill="#0d1117" rx="2"/>
+  <rect x="138" y="253" height="17" fill="#00aa44" opacity="0.8" rx="2">
+    <animate attributeName="width" values="254;236;273;254" dur="2.7s" repeatCount="indefinite" begin="0.6s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="266" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="1"> 950<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="2.7s" repeatCount="indefinite" begin="0.6s" calcMode="discrete"/></text>
+  <text x="122" y="266" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0"> 880<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="2.7s" repeatCount="indefinite" begin="0.6s" calcMode="discrete"/></text>
+  <text x="122" y="266" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0">1020<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="2.7s" repeatCount="indefinite" begin="0.6s" calcMode="discrete"/></text>
+  <text x="542" y="266" fill="#00aa44" font-family="'Courier New',monospace" font-size="12"> 99.99</text>
+
+  <!-- BID3  99.98  qty:[400,445,370]  bars:[107,119,99]  dur=3.3s begin=0.1s -->
+  <rect x="15" y="275" width="700" height="27" fill="#081208" rx="2"/>
+  <rect x="138" y="280" height="17" fill="#00aa44" opacity="0.8" rx="2">
+    <animate attributeName="width" values="107;119;99;107" dur="3.3s" repeatCount="indefinite" begin="0.1s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="293" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="1"> 400<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="3.3s" repeatCount="indefinite" begin="0.1s" calcMode="discrete"/></text>
+  <text x="122" y="293" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0"> 445<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="3.3s" repeatCount="indefinite" begin="0.1s" calcMode="discrete"/></text>
+  <text x="122" y="293" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0"> 370<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="3.3s" repeatCount="indefinite" begin="0.1s" calcMode="discrete"/></text>
+  <text x="542" y="293" fill="#00aa44" font-family="'Courier New',monospace" font-size="12"> 99.98</text>
+
+  <!-- BID4  99.97  qty:[1300,1180,1420]  bars:[348,316,380]  dur=2.5s begin=0.8s -->
+  <rect x="15" y="302" width="700" height="27" fill="#0d1117" rx="2"/>
+  <rect x="138" y="307" height="17" fill="#00aa44" opacity="0.8" rx="2">
+    <animate attributeName="width" values="348;316;380;348" dur="2.5s" repeatCount="indefinite" begin="0.8s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="320" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="1">1300<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="2.5s" repeatCount="indefinite" begin="0.8s" calcMode="discrete"/></text>
+  <text x="122" y="320" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0">1180<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="2.5s" repeatCount="indefinite" begin="0.8s" calcMode="discrete"/></text>
+  <text x="122" y="320" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0">1420<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="2.5s" repeatCount="indefinite" begin="0.8s" calcMode="discrete"/></text>
+  <text x="542" y="320" fill="#00aa44" font-family="'Courier New',monospace" font-size="12"> 99.97</text>
+
+  <!-- BID5  99.96  qty:[280,310,255]  bars:[75,83,68]  dur=3.0s begin=0.5s -->
+  <rect x="15" y="329" width="700" height="27" fill="#081208" rx="2"/>
+  <rect x="138" y="334" height="17" fill="#00aa44" opacity="0.8" rx="2">
+    <animate attributeName="width" values="75;83;68;75" dur="3.0s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+  <text x="122" y="347" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="1"> 280<animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.33;0.67;1" dur="3.0s" repeatCount="indefinite" begin="0.5s" calcMode="discrete"/></text>
+  <text x="122" y="347" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0"> 310<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.33;0.67;1" dur="3.0s" repeatCount="indefinite" begin="0.5s" calcMode="discrete"/></text>
+  <text x="122" y="347" text-anchor="end" fill="#00aa44" font-family="'Courier New',monospace" font-size="12" opacity="0"> 255<animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.33;0.67;1" dur="3.0s" repeatCount="indefinite" begin="0.5s" calcMode="discrete"/></text>
+  <text x="542" y="347" fill="#00aa44" font-family="'Courier New',monospace" font-size="12"> 99.96</text>
+
+  <!-- FOOTER -->
+  <line x1="15" y1="360" x2="715" y2="360" stroke="#21262d" stroke-width="1"/>
+  <text x="365" y="378" text-anchor="middle" fill="#484f58" font-family="'Courier New',monospace" font-size="10" letter-spacing="1">TAPE NEVER LIES  —  EDGE ALWAYS FOUND  —  ALPHA NEVER LEAKED</text>
+
+  <!-- SCAN LINE (renders on top) -->
+  <rect x="15" y="62" width="700" height="2" fill="#00FF41" opacity="0" rx="1">
+    <animate attributeName="y" values="62;357;62" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="opacity" values="0;0.4;0.4;0" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </rect>
+
+</svg>
